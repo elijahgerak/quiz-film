@@ -2,6 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <!-- Dark from the very first frame (coach, 2026-12-03: "a little white flash on the phone on load"): the page's own
+         colour and a dark color scheme before anything else, so WebKit never paints its default white canvas. -->
+    <meta name="color-scheme" content="dark">
+    <style>html,body{background:#121210;color-scheme:dark}</style>
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
     <meta name="theme-color" content="#121210">
     <meta name="robots" content="noindex">
@@ -24,7 +28,6 @@
     <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./launch/750x1334-plain.png">
     <link rel="manifest" href="./manifest.webmanifest">
     <title>Quiz Film</title>
-    <style>html{background:#121210}</style>
     <script type="module" crossorigin src="./assets/index-DO-d_Hms.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-AIRWDzCq.css">
   </head>
